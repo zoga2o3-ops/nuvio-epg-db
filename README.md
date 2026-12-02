@@ -22,20 +22,22 @@ filled in from the guide of its own country, when the user has downloaded that c
 `windowEnd` is unix seconds. Times in `programmes` are minutes since the epoch. A file whose window has
 ended is not used by the app, so the database must be rebuilt about every day.
 
-## Rebuilding
+## Updating
 
-From the main repository root:
+`.github/workflows/update.yml` runs `update.py` every day at about 03:17 UTC, and can be started by hand
+from the Actions tab. `update.py` clones the iptv-org/epg grabber at a pinned commit, grabs two days of
+XMLTV for each site, then builds the country files with `tools/build_epg.py`. The workflow commits only
+when something changed. A country that fails keeps its last good file, and the app skips files whose
+window has ended.
 
-```bash
-python tools/epg/build_epg.py us in sa ae eg uk de fr tr --out epg-db
-```
+To add a country or site, edit the lists at the top of `update.py`.
 
-The builder refuses a country when fewer than 20% of its channel ids carry that country's code.
-Brazil currently fails this check and is not in the database.
+The builder refuses a single-country guide when fewer than 20% of its channel ids carry that country's
+code. Brazil currently fails this check and is not in the database.
 
 ## Known gaps
 
-- Morocco (ma) and Canada (ca) have no usable source yet.
+- Morocco (ma) and Canada (ca) have no usable source yet, so their sites are not grabbed.
 - Brazil is blocked by the guard above.
 
 ## Licensing
