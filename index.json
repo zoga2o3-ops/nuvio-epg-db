@@ -1,104 +1,104 @@
 {
-  "generated": 1796243648,
+  "generated": 1796360576,
   "countries": [
     {
       "code": "ae",
       "name": "United Arab Emirates",
       "file": "ae.json.gz",
-      "bytes": 17979,
-      "sha256": "e227c3cd52b58473958e5141394dd61b662b20ea8481e48b7d821c3819aadedd",
-      "channels": 27,
-      "programmes": 1745,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "bytes": 46444,
+      "sha256": "817ee9a651f87fc836456de877d9a142a2751a84cf8aa9c8265219796d3f2894",
+      "channels": 40,
+      "programmes": 5220,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "de",
       "name": "Germany",
       "file": "de.json.gz",
-      "bytes": 146743,
-      "sha256": "a42773cd1215db556d350c61bcbbfd8d7389d70b841be7b68d4a8af451e3fb3f",
+      "bytes": 210159,
+      "sha256": "735cc55aabf458a96e19969c12a6fdb2da7a02cae04976dab629427e82f007c8",
       "channels": 328,
-      "programmes": 12756,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "programmes": 19268,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "eg",
       "name": "Egypt",
       "file": "eg.json.gz",
-      "bytes": 3419,
-      "sha256": "9ccc057da65f2551137ded44a32008ddbcfb379bc1751b27ec64029ce153a411",
-      "channels": 11,
-      "programmes": 269,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "bytes": 3796,
+      "sha256": "fec3ec88ea278f8a9e72257a99ab40e57ff5bd2e258b316555a63ab9c801684c",
+      "channels": 13,
+      "programmes": 298,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "fr",
       "name": "France",
       "file": "fr.json.gz",
-      "bytes": 153690,
-      "sha256": "712125d0b2d6990d342da5fe13ce5b58805b9792de7102f0f452b44dfbaea07e",
+      "bytes": 216513,
+      "sha256": "d940463b842b4d7b918d61327d97478694d4135e6572e5ceeb93cd6173b16d01",
       "channels": 424,
-      "programmes": 15234,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "programmes": 23010,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "in",
       "name": "India",
       "file": "in.json.gz",
-      "bytes": 511814,
-      "sha256": "89265ae6f774a01da2a87704ae9b9762a5a87e288fe5cc3d01e8c86fcf61864c",
-      "channels": 882,
-      "programmes": 69065,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "bytes": 572835,
+      "sha256": "39e81bac7c9633ddf39ed4a64055b3a68f8f39e9a4103c687ac3f77027b1eb3b",
+      "channels": 883,
+      "programmes": 78584,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "sa",
       "name": "Saudi Arabia",
       "file": "sa.json.gz",
-      "bytes": 27544,
-      "sha256": "0ff9a71fa4465dd67b0cde57d23d5a9a3158a80d0695e85e744665c6cb3eaa5a",
-      "channels": 38,
-      "programmes": 3266,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "bytes": 39710,
+      "sha256": "ec00a74411b94d2a357714f856bd70fbb80ba1a51ddc8325bf46d848d224b297",
+      "channels": 40,
+      "programmes": 5255,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "tr",
       "name": "Turkey",
       "file": "tr.json.gz",
-      "bytes": 15920,
-      "sha256": "bda504de57690e6850af2e595f31d496c813f31b97cca89482266407ff9537ea",
-      "channels": 32,
-      "programmes": 1396,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "bytes": 12659,
+      "sha256": "aa04e9e226373f1dae4b139d393b3188b30fb6186119a4de14d8e8e591430e12",
+      "channels": 23,
+      "programmes": 1247,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "uk",
       "name": "United Kingdom",
       "file": "uk.json.gz",
-      "bytes": 97011,
-      "sha256": "8eedea6d311216da72894d4a0536cd9be94fafa97af946a09e698ca1eef71fcd",
+      "bytes": 139769,
+      "sha256": "22fa52b95838e95f0549385fecb312bd42aaa86d5feb692cc84f0c5a851bb320",
       "channels": 361,
-      "programmes": 12189,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "programmes": 18262,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     },
     {
       "code": "us",
       "name": "United States",
       "file": "us.json.gz",
-      "bytes": 337029,
-      "sha256": "8be7f8e1252a0d45bc05085585253518a0a273b584d97ec5646bb2b393108404",
-      "channels": 1218,
-      "programmes": 35622,
-      "windowStart": 1796236448,
-      "windowEnd": 1796416448
+      "bytes": 245070,
+      "sha256": "4b335222b557269646838e9cb428ad59340442ef85b935b4bfd1662934aebc6a",
+      "channels": 1217,
+      "programmes": 23834,
+      "windowStart": 1796353376,
+      "windowEnd": 1796533376
     }
   ]
 }
